@@ -1,0 +1,17 @@
+﻿@model Pioneer.Employee
+
+<h1>Employee Details</h1>
+<p><strong>Name:</strong> @Model.Name</p>
+
+<h4>Properties</h4>
+<ul>
+    @foreach (var pv in Model.PropertyValues)
+    {
+        <li>
+            <strong>@pv.CustomProperty.Name:</strong> @pv.Value
+        </li>
+    }
+</ul>
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back</a>

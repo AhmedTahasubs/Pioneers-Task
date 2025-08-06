@@ -1,0 +1,17 @@
+H:\Subs\1-Work\Pioneer\Data Access\bin\Debug\net9.0\Data Access.deps.json
+H:\Subs\1-Work\Pioneer\Data Access\bin\Debug\net9.0\Data Access.runtimeconfig.json
+H:\Subs\1-Work\Pioneer\Data Access\bin\Debug\net9.0\Data Access.dll
+H:\Subs\1-Work\Pioneer\Data Access\bin\Debug\net9.0\Data Access.pdb
+H:\Subs\1-Work\Pioneer\Data Access\bin\Debug\net9.0\Models.dll
+H:\Subs\1-Work\Pioneer\Data Access\bin\Debug\net9.0\Models.pdb
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\Data Access.csproj.AssemblyReference.cache
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\Data Access.GeneratedMSBuildEditorConfig.editorconfig
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\Data Access.AssemblyInfoInputs.cache
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\Data Access.AssemblyInfo.cs
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\Data Access.csproj.CoreCompileInputs.cache
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\Data Acc.2A753020.Up2Date
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\Data Access.dll
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\refint\Data Access.dll
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\Data Access.pdb
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\Data Access.genruntimeconfig.cache
+H:\Subs\1-Work\Pioneer\Data Access\obj\Debug\net9.0\ref\Data Access.dll

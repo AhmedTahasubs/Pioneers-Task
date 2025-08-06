@@ -1,0 +1,61 @@
+﻿@model Pioneer.Employee
+@{
+    ViewData["Title"] = "Create";
+    var customProperties = ViewBag.CustomProperties as List<Models.CustomProperty>;
+}
+
+<h1>Create Employee</h1>
+
+<form asp-action="Create">
+    <div class="form-group">
+        <label asp-for="Name">Name <span class="text-danger">*</span></label>
+        <input asp-for="Name" required class="form-control" />
+        <span asp-validation-for="Name"  class="text-danger"></span>
+    </div>
+
+    <h4>Custom Properties</h4>
+
+    @foreach (var prop in customProperties)
+    {
+        <div class="form-group">
+            <label>
+                @prop.Name
+                @if (prop.IsRequired)
+                {
+                    <span class="text-danger">*</span>
+                }
+            </label>
+
+            @if (prop.Type == "String" || prop.Type == "Integer")
+            {
+                
+                <input name="@prop.Name" required="@prop.IsRequired" class="form-control" />
+            }
+            else if (prop.Type == "Date")
+            {
+                <input type="date" name="@prop.Name" required="@prop.IsRequired" class="form-control" />
+            }
+            else if (prop.Type == "Dropdown")
+            {
+                <select name="@prop.Name" required="@prop.IsRequired" class="form-control">
+                    @if (prop.DropdownValues != null)
+                    {
+                        foreach (var option in prop.DropdownValues)
+                        {
+                            <option value="@option.Value">@option.Value</option>
+                        }
+                    }
+                    else
+                    {
+                        <option disabled>No options available</option>
+                    }
+                </select>
+            }
+        </div>
+    }
+
+    <button type="submit" class="btn btn-primary">Create</button>
+</form>
+@section Scripts{
+    <partial name="_ValidationScriptsPartial" />
+}
